@@ -1,6 +1,6 @@
 # ShinAPI skill
 
-Search Japanese web pages. Returns passages with their URLs and credit lines.
+Search Japanese web pages. Returns their URLs, with short excerpts and credit lines.
 
 The `shinapi` Agent Skill tells an agent when to search ShinAPI, how to ask and what an answer means. It
 calls https://api.shinapi.com/v1/search with a key from https://console.shinapi.com, set as `SHINAPI_KEY`.
